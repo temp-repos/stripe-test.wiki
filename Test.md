@@ -1,3 +1,4 @@
 Welcome to the stripe-test wiki!
 
-<video src="http://files.danielchatfield.com/14MZe+" autoplay loop></video
+<video src="http://files.danielchatfield.com/14MZe+" autoplay loop>
+</video>
